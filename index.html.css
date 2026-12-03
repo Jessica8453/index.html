@@ -64,7 +64,7 @@ background: #4B4B94;}
 background: #7565BC; } 
 /* first number is thumb, second is track, firefox only */
 :root {
-scrollbar-color: #3E3D1E #A28E6B !important;
+scrollbar-color: #4B4B94 #7565BC !important;
 scrollbar-width: auto;}
  
 /* HEADERS -
@@ -91,11 +91,11 @@ Plan accordingly. */
  
 a:link,
 a:visited {
-color: #DA9DEE !important;
+color: #C077D9 !important;
 background: none !important; }
    
 a:hover {
-color: #DA9DEE !important; }
+color: #C077D9 !important; }
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -153,7 +153,7 @@ border-top: none !important; }
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
-background: #D5B4F4 !important;
+background: rgba(213, 180, 244, 0.7) !important;
 color: #7565BC !important;
 border: none !important;
 border-radius: 0px !important;} 
@@ -231,7 +231,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
  
 .panel {
-background: #D5B4F4 !important;
+background: rgba(213, 180, 244, 0.7) !important;
 color: #7565BC !important;
 border: none !important;
 border-radius: 0px !important;
@@ -243,7 +243,7 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #HEX !important; 
+background: #859ACE !important; 
 border-radius: 0px !important; }
 
 /* ENERGY */ .progress-bar-warning { 
@@ -327,7 +327,7 @@ have a super weird gap between the emotelist and the little triangle*/
 
 div.emoteList.active {
   background: #EBD8FF !important;
-  border: 1px solid #HEX !important;
+  border: 1px solid #DA9DEE !important;
   box-shadow: none !important;
 }
 div.emoteList.active::before {
@@ -344,7 +344,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: rgba(99, 190, 206, 0.6) !important;
 color: #CEF7FF !important;
-border: 3px double #HEX !important;
+border: 3px double rgba(56, 120, 145, 0.6) !important;
 border-radius: 0px !important;  }
 
 div.left {
@@ -393,7 +393,7 @@ border-radius: 0px !important;  }
 .inner-table .right {
 background: rgba(213, 180, 244, 0.7) !important;
 border-radius: 0px !important; 
-color: #HEX !important; } 
+color: #EBD8FF !important; } 
 
 .right_odd {
 background: none !important; }
@@ -415,7 +415,7 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('IMG LINK'); }
+content: url('https://imgur.com/a/cHoTpVh'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
@@ -457,28 +457,30 @@ content: url('https://static.lioden.com/images/items/Amusement/nestingbundle.png
 width: 75px;
 height: 75px; }
 
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
+a[href$="434732"]>div.cave-grid>img {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/SereneGrotto.png')!important;
 width: 258px !important;
 height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important; 
+a[href$="439761"]>div.cave-grid>img {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/readyforadate.png')!important; 
 width: 258px !important;
 height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
+a[href$="449717"]>div.cave-grid>img {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/febcave.png')!important;
 width: 258px !important;
 height: auto !important; }
 
 
-div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
-a[href$="unsorted.php?id=USERID"]>div.cave-grid>img{
-content: url('IMG LINK')!important;
+a[href$="nesting.php?id=493468"]>div.cave-grid>img {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/tanglcliff.png')!important; 
 width: 75px;
 height: 75px;}
-a[href*="lionoverview.php?id=USERID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
+a[href$="unsorted.php?id=493468"]>div.cave-grid>img{
+content: url('https://static.lioden.com/images/dynamic/backgrounds/romantic_waterfall1.png')!important;
+width: 75px;
+height: 75px;}
+a[href*="lionoverview.php?id=493468"]>div.cave-grid>img {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/HeavenRuins.png')!important;
 width: 75px;
 height: 75px; }
 
