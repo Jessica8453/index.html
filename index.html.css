@@ -413,9 +413,9 @@ otherwise it can make your navbar look weird.
 192x120 */
    
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
-display: url('https://imgur.com/a/cHoTpVh');}
+display: url('https://cdn.imgchest.com/files/0bd8ce097c90.png');}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://imgur.com/a/cHoTpVh'); }
+content: url('https://cdn.imgchest.com/files/0bd8ce097c90.png'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
