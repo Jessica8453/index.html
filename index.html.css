@@ -413,7 +413,7 @@ otherwise it can make your navbar look weird.
 192x120 */
    
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
-display: url('https://cdn.imgchest.com/files/0bd8ce097c90.png');}
+display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
 content: url('https://cdn.imgchest.com/files/0bd8ce097c90.png'); }
  
