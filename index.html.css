@@ -188,6 +188,16 @@ text-shadow: none !important;
 color: #CEF7FF !important;
 }
 
+/* SAVE TERRITORY BUTTON */
+
+input, input:hover {
+backgroung: #0B6792 !important;
+border: none !important;
+border-radius: 0px;
+text-shadow: none !important;
+color: #CEF7FF !important;
+}
+
 /* HIDE CHAT BUTTON */
 
 input#btnToggleSidebarChat, input#btnToggleSidebarChat:hover {
