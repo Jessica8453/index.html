@@ -149,7 +149,45 @@ background: #7565BC !important; }
 box-shadow: none !important;
 border-top: none !important; }
 
- 
+/* BOOKMARK BUTTON */
+
+input.floatright, input.floatright:hover {
+background: #0B6792 !important;
+border: none !important;
+border-radius: 0px;
+color: #CEF7FF !important;
+}
+
+/* SWITCH ACCOUNT BUTTON */
+
+button.button, button.button:hover {
+background: #0B6792 !important;
+border: none !important;
+border-radius: 0px;
+text-shadow: none !important;
+color: #CEF7FF !important;
+}
+
+/* ROAR BUTTON */
+
+input#btnChatSend, input#btnChatSend:hover {
+background: #0B6792 !important;
+border: none !important;
+border-radius: 0px;
+text-shadow: none !important;
+color: #CEF7FF !important;
+}
+
+/* HIDE CHAT BUTTON */
+
+input#btnToggleSidebarChat, input#btnToggleSidebarChat:hover {
+background: #0B6792 !important;
+border: none !important;
+border-radius: 0px;
+text-shadow: none !important;
+color: #CEF7FF !important;
+}
+
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
@@ -471,18 +509,18 @@ width: 258px !important;
 height: auto !important; }
 
 
-a[href$="nesting.php?id=493468"]>div.cave-grid>img {
+a[href$="nesting.php"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/dynamic/backgrounds/tanglcliff.png')!important; 
-width: 75px;
-height: 75px;}
-a[href$="unsorted.php?id=493468"]>div.cave-grid>img{
+width: 258px !important;
+height: auto !important; }
+a[href$="unsorted.php?id=493468"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/dynamic/backgrounds/romantic_waterfall1.png')!important;
-width: 75px;
-height: 75px;}
+width: 258px !important;
+height: auto !important; }
 a[href*="lionoverview.php?id=493468"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/dynamic/backgrounds/HeavenRuins.png')!important;
-width: 75px;
-height: 75px; }
+width: 258px !important;
+height: auto !important; }
 
 a[href$="unsorted-beetles.php?id=USERID"] img {
 content:url('IMG LINK') !important;
@@ -609,6 +647,12 @@ height: 250px; }
 AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 	
+/* a leaf - https://www.cursors-4u.com/cursor/a-leaf */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/leaf-9dc2c632-64.webp') 18 18, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
