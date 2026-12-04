@@ -620,7 +620,7 @@ overflow-y: auto;
 height: 250px; }
    
 .Box2 {
-float: right;
+float: left;
 background: rgba(169, 158, 253, 0.6) !important;
 color: #EBD8FF !important;
 border: none !important;
@@ -637,7 +637,7 @@ overflow-y: auto;
 height: 250px; }
 	
 .Box3 {
-float: left;
+float: right;
 background: rgba(169, 158, 253, 0.6) !important;
 color: #EBD8FF !important;
 border: none !important;
