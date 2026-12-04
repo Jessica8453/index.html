@@ -621,8 +621,8 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(169, 158, 253, 0.6) !important;
+color: #EBD8FF !important;
 border: none !important;
 border-radius: 0px !important;
 padding: 5px;
@@ -638,8 +638,8 @@ height: 250px; }
 	
 .Box3 {
 float: right;
-background: #HEX !important;
-color: #HEX !important;
+background: rgba(169, 158, 253, 0.6) !important;
+color: #EBD8FF !important;
 border: none !important;
 border-radius: 0px !important;
 padding: 5px;
