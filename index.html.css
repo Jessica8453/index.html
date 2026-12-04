@@ -597,7 +597,7 @@ background: none;
 height: 75px;
 padding: 0px;
 display: flex;
-gap: 10px;
+gap: 25px;
 justify-content: center;
 transition: 1s }
 .boxcontainer:hover {
@@ -629,7 +629,7 @@ border-radius: 0px !important;
 padding: 5px;
 float: right;
 height: 75px;
-width: 45%;
+width: 35%;
 overflow: hidden;
 margin-bottom: 10px;
 transition: 1s }   
@@ -646,7 +646,7 @@ border-radius: 0px !important;
 padding: 5px;
 float: right;
 height: 75px;
-width: 45%;
+width: 35%;
 overflow: hidden;
 margin-bottom: 10px;
 transition: 1s }   
