@@ -178,6 +178,16 @@ text-shadow: none !important;
 color: #CEF7FF !important;
 }
 
+/* POST COMMENT BUTTON */
+
+input#postComment, input#postComment:hover {
+background: #0B6792 !important;
+border: none !important;
+border-radius: 0px;
+text-shadow: none !important;
+color: #CEF7FF !important;
+}
+
 /* HIDE CHAT BUTTON */
 
 input#btnToggleSidebarChat, input#btnToggleSidebarChat:hover {
@@ -647,9 +657,9 @@ height: 250px; }
 AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 	
-/* a leaf - https://www.cursors-4u.com/cursor/a-leaf */
+/* Fairy - https://www.cursors-4u.com/cursor/fairy-3 */
 * {
-  cursor: url('https://cdn.cursors-4u.net/previews/leaf-9dc2c632-64.webp') 18 18, auto !important;
+  cursor: url('https://cdn.cursors-4u.net/css-previews/fairy-1237c287-css.webp') 0 0, auto !important;
 }
 /* End www.Cursors-4U.com Code */
 
