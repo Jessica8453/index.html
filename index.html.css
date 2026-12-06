@@ -41,11 +41,24 @@ The first one is for PC, the second is for mobile. You can also use an image in 
 via replacing #HEX with url('IMG LINK') center center fixed;
 BUT I recommend repeating patterns rather than full images. */
  
-@media screen and (min-width: 601px) { 
+@media screen and (min-width: 768px) { 
 body {
-background: url('https://static.lioden.com/images/dynamic/backgrounds/herbgrovenight.png') center center fixed;
+background: url('https://static.lioden.com/images/dynamic/backgrounds/herbgrovenight.png') center center fixed!important;
+background-repeat: no-repeat;
 background-size: 100%;
-color: #EBD8FF; } }
+color: #EBD8FF; 
+} 
+}
+
+@media screen and (max-width: 768px) {
+body {
+background: url('https://static.lioden.com/images/dynamic/backgrounds/herbgrovenight.png') center center fixed !important;
+background-repeat: no-repeat;
+background-size: 100%;
+width: auto !important;
+min-width: 600px !important;
+}
+}
 
 @media screen and (max-width: 600px){
 body {
@@ -267,8 +280,9 @@ border-bottom: none !important;
 border-radius: 0px !important;
 color: #HEX !important;
 text-align: center !important;}
+
 .text-muted { 
-color: #HEX !important; }
+color: #4B4B94 !important; }
 
 input.bad {
 background: #4B4B94 !important;
