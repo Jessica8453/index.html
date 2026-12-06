@@ -188,45 +188,6 @@ text-shadow: none !important;
 color: #CEF7FF !important;
 }
 
-/* CHAT SETTINGS BUTTON */
-
-button#btnChatSettings, button#btnChatSettings:hover {
-background: #0B6792 !important;
-border: none !important;
-border-radius: 0px;
-text-shadow: none !important;
-color: #CEF7FF !important;
-}
-
-/* LOAD NEW MESSAGES BUTTON */
-
-button#btnLoadNewMessages, button#btnLoadNewMessages:hover {
-background: #0B6792 !important;
-border: none !important;
-border-radius: 0px;
-text-shadow: none !important;
-color: #CEF7FF !important;
-}
-
-/* COMMENT TEXT IN COMMENT BAR */
-
-input#comment, input#comment:hover {
-background: #0B6792 !important;
-border: none !important;
-border-radius: 0px;
-text-shadow: none !important;
-color: #CEF7FF !important;
-}
-
-/* CHAT MESSAGE MENU BUTTON */
-button.s-chat-message_menu, button.s-chat-message_menu:hover {
-background: #0B6792 !important;
-border: none !important;
-border-radius: 0px;
-text-shadow: none !important;
-color: #CEF7FF !important;
-}
-
 /* SAVE TERRITORY BUTTON */
 
 input, input:hover {
